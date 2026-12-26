@@ -1,0 +1,14 @@
+{
+  "name": "joaomiguelcaldeira",
+  "description": "Claude Code plugins by joaomiguelcaldeira",
+  "owner": {
+    "name": "joaomiguelcaldeira"
+  },
+  "plugins": [
+    {
+      "name": "reopen-sessions",
+      "source": "./",
+      "description": "Restore your Claude Code sessions after a restart."
+    }
+  ]
+}

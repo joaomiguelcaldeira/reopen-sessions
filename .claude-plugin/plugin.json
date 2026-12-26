@@ -1,0 +1,29 @@
+{
+  "name": "reopen-sessions",
+  "version": "1.0.0",
+  "description": "Restore your Claude Code sessions after a restart: asks when you type claude, and /restore reopens any saved session in its own terminal tab.",
+  "author": {
+    "name": "joaomiguelcaldeira",
+    "url": "https://github.com/joaomiguelcaldeira"
+  },
+  "homepage": "https://github.com/joaomiguelcaldeira/reopen-sessions",
+  "repository": "https://github.com/joaomiguelcaldeira/reopen-sessions",
+  "license": "MIT",
+  "keywords": [
+    "restore",
+    "resume",
+    "sessions",
+    "reboot",
+    "restart",
+    "tabs",
+    "mod"
+  ],
+  "userConfig": {
+    "askAtStart": {
+      "type": "boolean",
+      "title": "Ask when Claude starts",
+      "description": "Ask which sessions to reopen when you type claude. When off, use /restore.",
+      "default": true
+    }
+  }
+}
