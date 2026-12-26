@@ -2,7 +2,7 @@
 
 **Restore your Claude Code sessions after a restart.** Type `claude` and it asks which of your sessions to bring back, each in its own terminal tab, in its own folder, with its conversation.
 
-![Typing claude after a restart asks which sessions to restore, then opens each in its own tab](assets/demo.svg)
+![Typing claude after a restart asks which sessions to restore, then opens each in its own tab](assets/demo.gif)
 
 - **Nothing to remember.** It asks by itself. No new command, no script to run after rebooting.
 - **Does not rely on a clean shutdown.** Sessions are noted while they run.
